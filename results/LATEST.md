@@ -2,8 +2,8 @@
 
 - Repo: `gabrielmachadogh/Backtests.v2`
 - Branch: `backtest-results`
-- Workflow run: https://github.com/gabrielmachadogh/Backtests.v2/actions/runs/47514376591
-- UTC: 2026-12-05 11:26:12
+- Workflow run: https://github.com/gabrielmachadogh/Backtests.v2/actions/runs/47642970404
+- UTC: 2026-12-06 11:17:51
 
 ## Backtest
 - Trades: https://github.com/gabrielmachadogh/Backtests.v2/blob/backtest-results/results/backtest_trades_BTC_USDT_1h_long.csv
