@@ -6,19 +6,19 @@ Regras FIXAS (pré-definidas). Thresholds calculados no TREINO.
 
 | name | filters | rule | trades_test | wr_test | Δwr_test | evR_test | ΔevR_test |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RR1_ret3_high50 | 1 | ret_3_pct high50@0.0350147 | 45 | 46,7% | 0,8% | -0.0667 | 0.0167 |
-| RR1_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0350147 AND slope_strength low80@0.266496 | 41 | 46,3% | 0,5% | -0.0732 | 0.0102 |
-| RR1_magap_high60 | 1 | ma_gap_pct high60@1.22782 | 46 | 45,7% | -0,2% | -0.0870 | -0.0036 |
-| RR1_volz_high50 | 1 | vol_z high50@-0.237565 | 57 | 42,1% | -3,7% | -0.1579 | -0.0746 |
+| RR1_ret3_high50 | 1 | ret_3_pct high50@0.0350409 | 44 | 47,7% | 0,9% | -0.0455 | 0.0170 |
+| RR1_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0350409 AND slope_strength low80@0.26596 | 40 | 47,5% | 0,6% | -0.0500 | 0.0125 |
+| RR1_magap_high60 | 1 | ma_gap_pct high60@1.22568 | 47 | 46,8% | -0,1% | -0.0638 | -0.0013 |
+| RR1_volz_high50 | 1 | vol_z high50@-0.234643 | 56 | 42,9% | -4,0% | -0.1429 | -0.0804 |
 
 ## RR 1.5
 
 | name | filters | rule | trades_test | wr_test | Δwr_test | evR_test | ΔevR_test |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RR1p5_magap_high60 | 1 | ma_gap_pct high60@1.20293 | 46 | 45,7% | 2,6% | 0.1413 | 0.0660 |
-| RR1p5_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0361298 AND slope_strength low80@0.266496 | 39 | 43,6% | 0,6% | 0.0897 | 0.0145 |
-| RR1p5_ret3_high50 | 1 | ret_3_pct high50@0.0361298 | 43 | 41,9% | -1,2% | 0.0465 | -0.0288 |
-| RR1p5_volz_high50 | 1 | vol_z high50@-0.238376 | 55 | 38,2% | -4,8% | -0.0455 | -0.1207 |
+| RR1p5_magap_high60 | 1 | ma_gap_pct high60@1.19923 | 47 | 46,8% | 3,8% | 0.1702 | 0.0949 |
+| RR1p5_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0371925 AND slope_strength low80@0.26596 | 38 | 42,1% | -0,9% | 0.0526 | -0.0226 |
+| RR1p5_ret3_high50 | 1 | ret_3_pct high50@0.0371925 | 42 | 40,5% | -2,5% | 0.0119 | -0.0634 |
+| RR1p5_volz_high50 | 1 | vol_z high50@-0.237565 | 54 | 37,0% | -6,0% | -0.0741 | -0.1493 |
 
 ## RR 2.0
 
