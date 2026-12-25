@@ -6,9 +6,9 @@ Regras FIXAS (pré-definidas). Thresholds calculados no TREINO.
 
 | name | filters | rule | trades_test | wr_test | Δwr_test | evR_test | ΔevR_test |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RR1_ret3_high50 | 1 | ret_3_pct high50@0.0372722 | 91 | 53,8% | 4,4% | 0.0769 | 0.0872 |
-| RR1_volz_high50 | 1 | vol_z high50@-0.29227 | 120 | 52,5% | 3,0% | 0.0500 | 0.0603 |
-| RR1_magap_high60 | 1 | ma_gap_pct high60@1.31768 | 94 | 48,9% | -0,5% | -0.0213 | -0.0110 |
+| RR1_ret3_high50 | 1 | ret_3_pct high50@0.0383034 | 91 | 54,9% | 4,9% | 0.0989 | 0.0989 |
+| RR1_volz_high50 | 1 | vol_z high50@-0.291583 | 120 | 53,3% | 3,3% | 0.0667 | 0.0667 |
+| RR1_magap_high60 | 1 | ma_gap_pct high60@1.31488 | 95 | 49,5% | -0,5% | -0.0105 | -0.0105 |
 
 ## RR 1.5
 
