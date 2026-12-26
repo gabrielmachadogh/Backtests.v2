@@ -17,10 +17,10 @@ Regras FIXAS (pré-definidas). Thresholds calculados no TREINO.
 
 | name | filters | rule | trades_test | wr_test | Δwr_test | evR_test | ΔevR_test |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RR1p5_magap_high60 | 1 | ma_gap_pct high60@1.23248 | 70 | 45,7% | 5,7% | 0.1429 | 0.1429 |
-| RR1p5_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0350147 AND slope_strength low80@0.271206 | 59 | 42,4% | 2,4% | 0.0593 | 0.0593 |
-| RR1p5_ret3_high50 | 1 | ret_3_pct high50@0.0350147 | 68 | 39,7% | -0,3% | -0.0074 | -0.0074 |
-| RR1p5_volz_high50 | 1 | vol_z high50@-0.275492 | 86 | 37,2% | -2,8% | -0.0698 | -0.0698 |
+| RR1p5_magap_high60 | 1 | ma_gap_pct high60@1.23748 | 70 | 47,1% | 6,4% | 0.1786 | 0.1607 |
+| RR1p5_ret3_high50__AND__slope_low80 | 2 | ret_3_pct high50@0.0350409 AND slope_strength low80@0.271171 | 58 | 43,1% | 2,4% | 0.0776 | 0.0597 |
+| RR1p5_ret3_high50 | 1 | ret_3_pct high50@0.0350409 | 68 | 41,2% | 0,5% | 0.0294 | 0.0116 |
+| RR1p5_volz_high50 | 1 | vol_z high50@-0.277879 | 87 | 37,9% | -2,8% | -0.0517 | -0.0696 |
 
 ## RR 2.0
 
