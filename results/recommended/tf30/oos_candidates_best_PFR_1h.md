@@ -26,10 +26,10 @@ Regras FIXAS (pré-definidas). Thresholds calculados no TREINO.
 
 | name | filters | rule | trades_test | wr_test | Δwr_test | evR_test | ΔevR_test |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RR2_rsi_high60__AND__pullback_atr_low50 | 2 | rsi high60@59.9765 AND pullback_from_new_high_atr low50@1.04913 | 62 | 43,5% | 9,0% | 0.3065 | 0.2697 |
-| RR2_pullback_atr_low50 | 1 | pullback_from_new_high_atr low50@1.04913 | 78 | 41,0% | 6,5% | 0.2308 | 0.1940 |
-| RR2_rsi_high60 | 1 | rsi high60@59.9765 | 87 | 40,2% | 5,7% | 0.2069 | 0.1701 |
+| RR2_rsi_high60__AND__pullback_atr_low50 | 2 | rsi high60@59.9202 AND pullback_from_new_high_atr low50@1.05303 | 64 | 42,2% | 7,6% | 0.2656 | 0.2289 |
+| RR2_pullback_atr_low50 | 1 | pullback_from_new_high_atr low50@1.05303 | 80 | 40,0% | 5,4% | 0.2000 | 0.1632 |
+| RR2_rsi_high60 | 1 | rsi high60@59.9202 | 89 | 39,3% | 4,8% | 0.1798 | 0.1430 |
 | RR2_after_new_high_recent_flag_high50 | 1 | after_new_high_recent_flag high50@1 | 85 | 38,8% | 4,3% | 0.1647 | 0.1279 |
-| RR2_ret3_high50 | 1 | ret_3_pct high50@0.0350147 | 66 | 36,4% | 1,8% | 0.0909 | 0.0541 |
-| RR2_volz_high50 | 1 | vol_z high50@-0.290896 | 84 | 32,1% | -2,4% | -0.0357 | -0.0725 |
+| RR2_ret3_high50 | 1 | ret_3_pct high50@0.0350409 | 66 | 36,4% | 1,8% | 0.0909 | 0.0541 |
+| RR2_volz_high50 | 1 | vol_z high50@-0.291583 | 85 | 31,8% | -2,8% | -0.0471 | -0.0838 |
 
